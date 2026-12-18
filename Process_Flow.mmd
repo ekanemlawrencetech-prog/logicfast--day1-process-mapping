@@ -1,0 +1,15 @@
+flowchart TD
+    A([START]) --> B[1. Answer call and ask visit reason]
+    B --> C[2. Collect patient details in paper notebook]
+    C --> D[3. Check appointment diary and clinician schedule]
+    D --> E{Is requested slot available?}
+    E -- Yes --> G[4. Agree appointment slot with patient]
+    E -- No --> F[Offer an alternative slot]
+    F --> H{Does patient accept alternative?}
+    H -- Yes --> G
+    H -- No --> I[Record that no booking was made]
+    I --> Z([END – No booking])
+    G --> J[5. Record appointment in paper diary]
+    J --> K[6. Confirm details verbally]
+    K --> L[7. Check and mark patient arrival]
+    L --> M([END – Booking process])
